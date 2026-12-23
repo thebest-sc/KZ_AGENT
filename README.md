@@ -120,19 +120,6 @@ KZ_AGENT is still under development.
 
 Always verify the results of important tasks yourself.
 
-## 🗺️ Roadmap
-
-- [x] Local AI integration
-- [x] Task planning
-- [x] Approval-based execution
-- [x] Desktop interaction
-- [x] Task progress tracking
-- [x] Pause and resume support
-- [x] Improved natural-language understanding
-- [x] More supported applications
-- [x] Advanced task verification
-- [x] Better long-task handling
-
 ## 👨‍💻 Developer
 
 Created by **thebest-sc**
