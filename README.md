@@ -65,7 +65,7 @@ pip install -r requirements.txt
 
 Download Ollama from:
 
-https://ollama.com/
+[https://ollama.com/](https://ollama.com/)
 
 ### 5. Download the AI model
 
@@ -124,4 +124,27 @@ Always verify the results of important tasks yourself.
 
 - [x] Local AI integration
 - [x] Task planning
--
+- [x] Approval-based execution
+- [x] Desktop interaction
+- [x] Task progress tracking
+- [x] Pause and resume support
+- [x] Improved natural-language understanding
+- [x] More supported applications
+- [x] Advanced task verification
+- [x] Better long-task handling
+
+## 👨‍💻 Developer
+
+Created by **thebest-sc**
+
+GitHub: [https://github.com/thebest-sc](https://github.com/thebest-sc)
+
+## 📄 License
+
+Choose a license for this project before distributing it. See GitHub's license documentation:
+
+[https://choosealicense.com/](https://choosealicense.com/)
+
+---
+
+**KZ_AGENT — Your desktop, powered by local AI.** 🚀
